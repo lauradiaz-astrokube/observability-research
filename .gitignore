@@ -1,0 +1,6 @@
+.env
+mlflow.db
+mlflow.log
+phoenix.log
+*.pyc
+__pycache__/
